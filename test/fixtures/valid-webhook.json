@@ -1,0 +1,27 @@
+{
+  "object": "whatsapp_business_account",
+  "entry": [
+    {
+      "id": "102290129340398",
+      "changes": [
+        {
+          "value": {
+            "messaging_product": "whatsapp",
+            "metadata": {
+              "display_phone_number": "15550551234",
+              "phone_number_id": "106540352242922"
+            },
+            "messages": [
+              {
+                "from": "5511999998888",
+                "id": "wamid.HBgLNTUxMTk5OTk4ODg4FQIAEhgUM0E0Qjg5RkExQTJCM0M0RDVFNkY3AA==",
+                "timestamp": "1718553600",
+                "type": "text"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

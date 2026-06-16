@@ -1,0 +1,14 @@
+{
+  "name": "webhook-contract-tests",
+  "version": "1.0.0",
+  "description": "Exemplo minimo de testes de contrato para webhooks com zod e node --test.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "zod": "^3.23.8"
+  },
+  "license": "MIT",
+  "author": "João Victor Souza"
+}
